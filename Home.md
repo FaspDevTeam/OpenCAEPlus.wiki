@@ -2,6 +2,16 @@ Welcome to the OpenCAEPlus wiki!
 
 # Development Environment
 
+## for Linux:
+
+### vscode
+
+### emacs
+
+### cmake 
+
+### gcc/g++
+
 ## for Windows:
 
 ### [mingw64](https://www.mingw-w64.org/)
@@ -19,3 +29,11 @@ MSYS2 is a collection of tools and libraries providing you with an easy-to-use e
 ### gcc
 
 ### vscode
+
+# Prepost Processing
+
+# Finite Element Solver
+
+# Numerical Linear Solver
+
+# Artificial Intelligence
